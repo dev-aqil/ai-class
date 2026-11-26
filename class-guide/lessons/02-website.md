@@ -40,7 +40,7 @@ Add the agreed section order, main button, and visual choices from Step 3 to the
 
 Checkpoint for the learner: Confirm the logo or wordmark and any photos display, then test the main link or button.
 
-Optional design review after the first preview. Share a screenshot or describe what you see, then ask ChatGPT: “What single change would make the main action easier to find on a phone? Explain why, and show me how to make that change.” Preview the result before deciding whether to keep it.
+Optional design practice after the first preview. If you have a supported coding agent, follow the [skill installation walkthrough](../README.md#optional-design-skill-practice) to install a skill yourself and test it on a copy. In regular ChatGPT, share a screenshot or describe what you see, then ask: “What single change would make the main action easier to find on a phone? Explain why, and show me how to make that change.” Preview the result before deciding whether to keep it.
 
 ## Step 7 · Customize and fix a bug
 

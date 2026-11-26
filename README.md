@@ -23,6 +23,6 @@ Use a signed-in ChatGPT account and a free Netlify account. In regular ChatGPT o
 | 7 | Customize the website and fix a practice bug. |
 | 8 | Publish on Netlify, then update the same live site. |
 
-After Step 6, the instructor can install a design skill in a coding agent and apply it to a copy of the first version. Compare the same page before and after one visible change. Participants using regular ChatGPT can follow the design review in Step 6.
+After saving your first preview in Step 6, you can practice installing a design skill yourself in a supported coding agent such as Codex CLI. Use the skill on a copy of your website and compare one visible change with your first version. If you're using regular ChatGPT, use the design-review prompt in Step 6.
 
-See the [instructor notes](class-guide/README.md) for design skill installation links and the classroom pilot checklist.
+See the [skill installation walkthrough](class-guide/README.md#optional-design-skill-practice) for the installation links and learner checkpoints.
