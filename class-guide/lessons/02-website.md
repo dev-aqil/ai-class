@@ -1,5 +1,18 @@
 # Build, fix, and publish a website
 
+## Worked example · Bakery catalogue
+
+Run this as a short guided build before Step 3. Use the same brief and media files for everyone so learners can compare their finished pages. Use the exercise business name, Zara Bakery, and a fixed section order: a welcome section with a “Lihat Menu” button, a three-item bakery catalogue, then a section with a short video and an audio clip. Use Bahasa Melayu by default with an English switch. The main button scrolls to the catalogue.
+
+Before class, prepare one shared ZIP with media you can distribute. Include a wide banner photo, one primary photo for each of the three products, one alternate photo for at least one product, a short MP4, and a short MP3. Add a source note and provide a working reference build for learners to compare against. Use the same filenames in the lesson and the pack, or supply a filename-to-section list with the pack.
+
+Use the [class bakery photos](../assets/bakery-photos/README.md) and include the [class bakery icons](../assets/icons/README.md) in that pack. Use the loaf icon beside “Lihat Menu” so learners can see how a local icon is added to a working button.
+
+1. Have the learner extract the media pack. Give them the preset brief above as a single copyable prompt, with the exact filenames and what goes where.
+2. Generate a single `index.html` that links to those local files. Have the learner save it beside the media and open it in a browser.
+3. Add a short fade-in, hover feedback, and a crossfade to the alternate product photo using the motion guidance in Step 6. Use native video and audio controls and start playback only on request.
+4. Have the learner test the menu button, language switch, image swap and touch controls, video, and audio. Compare with the reference build, then return to their own project at Step 3.
+
 ## Step 3 · Plan the page design
 
 Use the revised website prompt from Step 2. Ask the learner to paste it into the class chat if it is missing. Confirm what visitors should do first and ask whether the learner already has a layout in mind. If they are unsure, share two or three examples relevant to their business and point out one feature to look at on each site:
@@ -36,17 +49,37 @@ Open each stock photo's source page and check that its free-use terms cover the 
 
 Keep the photo's source link. Use stock photos as general illustrations and avoid presenting them as the learner's actual products, team, or premises.
 
-Checkpoint for the learner: Approve the image list and any placeholders, then wait for Step 6. In Step 5, ask for approval only. Skip download tasks and download checklists. In Step 6, try retrieving the approved images before asking the learner to download and attach only the specific files the chat couldn't retrieve.
+Checkpoint for the learner: Approve the image list and any placeholders, then wait for Step 6. In Step 5, ask for approval only.
 
 ## Step 6 · Build and preview
 
-Add the agreed section order, main button, and visual choices from Step 3 to the prompt from Step 2. Ask ChatGPT in the same Project chat to create a downloadable website ZIP with `index.html` at the top level and the logo and photos included. Use relative paths for included assets. Include the learner's original photos if accessible, and retrieve the selected stock files when the chat's tools can do so. For missing assets, ask only for the files still needed or use an agreed placeholder or text wordmark. List any substitutions when delivering the ZIP.
+Add the agreed section order, main button, and visual choices from Step 3 to the prompt from Step 2. Ask ChatGPT in the same Project chat to create a downloadable website ZIP with `index.html` at the top level and any accessible logo and photo files included. Use relative paths for included assets. Try retrieving the approved stock files when the chat's tools allow it.
+
+If approved photos can't be bundled, keep the first preview usable. Use direct image URLs only if the host permits embedding and the URLs can be verified to load. Otherwise, show styled placeholders and keep the product names and details visible. List which images were bundled, linked, or replaced. If the learner wants a self-contained ZIP with every photo, give the exact source link and expected filename for each missing file. They can download those originals and place them in the extracted website folder at the paths you specify.
 
 Have the learner download and extract the ZIP, then open `index.html` in a browser. If file generation or downloads are unavailable, give them the HTML to save as `index.html` and help them put it beside their original images in one website folder. Take a screenshot of the first version for comparison.
 
 Checkpoint for the learner: Confirm the logo or wordmark and any photos display, then test the main link or button.
 
-Optional design practice after the first preview. If you have a supported coding agent, follow the [skill installation walkthrough](../README.md#optional-design-skill-practice) to install a skill yourself and test it on a copy. In regular ChatGPT, share a screenshot or describe what you see, then ask: “What single change would make the main action easier to find on a phone? Explain why, and show me how to make that change.” Preview the result before deciding whether to keep it.
+### Motion and product photos
+
+Choose a small, consistent set of icons that matches the business, such as a loaf for the menu, a pin for directions, and a bag for pickup. Use a simple local SVG for a custom icon when it helps identify the action. Pair unfamiliar icons with visible labels, hide decorative icons from screen readers, and give icon-only controls an accessible name.
+
+Use brief CSS hover and keyboard focus feedback on buttons and links. Fade in the heading and selected sections once, and keep content visible if scripts fail. Respect reduced-motion preferences by showing content immediately and making photo changes instant.
+
+If a product has a second photo, crossfade to it on hover and keep both photos the same size so the card stays in place. Offer a labelled “View alternate photo” button for touch and keyboard users. Keep the primary photo visible when only one photo is available. Test the hover effect with a mouse, the button with a keyboard or touchscreen, and the page with reduced motion enabled.
+
+### Customer-facing copy and functionality
+
+Write the site as the business's public website, using the business name and the facts the learner supplied. Remove template and classroom labels such as “demo,” “prototype,” “sample,” and “AI-generated” from page copy. Keep image source and replacement notes in the handoff, outside the public page. Use stock images as general illustrations, with accurate alt text and no claim that they show the business's actual products, team, or premises.
+
+Use working links and buttons for the actions the business offers. Use confirmed contact details, prices, and hours. If a detail or integration is missing, omit the affected claim or use a working alternative such as a link to the menu. Before publishing, test the main action, navigation, and language switch if included.
+
+### Install and try Impeccable
+
+After saving the first ZIP and a screenshot, open Plugins in ChatGPT, search for Impeccable, and select Install if available. Open a new chat in the same Project, type `@`, and select Impeccable if it appears. Share the first preview and ask for one specific improvement, such as making the main button easier to find on a phone. Apply the change to a copy and compare it with the first preview.
+
+If the plugin is unavailable on your account, ask regular ChatGPT for the same design review or follow the [coding-agent walkthrough](../README.md#optional-design-skill-practice).
 
 ## Step 7 · Customize and fix a bug
 

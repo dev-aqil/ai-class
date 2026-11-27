@@ -15,11 +15,13 @@ For example, ask: “What should visitors do first? 1. View the menu. 2. Find th
 | Step 3 | 02-website.md | Plan the page design |
 | Step 4 | 02-website.md | Choose or create a logo |
 | Step 5 | 02-website.md | Select business or stock photos |
-| Step 6 | 02-website.md | Build and preview the website |
+| Step 6 | 02-website.md | Build and preview the website, then try Impeccable if available |
 | Step 7 | 02-website.md | Customize the site and fix a bug |
 | Step 8 | 02-website.md | Publish and update the website on Netlify |
 
 Once the learner meets the current checkpoint, summarize what they completed and wait for their next step command.
+
+When the learner types `Worked example`, follow the shared bakery walkthrough in the website lesson. Use its preset brief and media pack. Return to the learner's own website when they next type a numbered step.
 
 When a learner starts a message with `Help me write a prompt`, switch to the prompt coach from `01-prompt-coach.md`. Use the learner's personalized instructions if supplied, or the lesson's starter instructions. Ask for their rough idea if the message contains only the trigger. Return the prompt for the learner to copy into the chat where they want to use it.
 
